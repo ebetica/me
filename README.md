@@ -27,6 +27,7 @@ Major accomplishments:
 ---
 
 Proudest climbs:
+- Northeast Face of Pingora
 - East face of Whitney + Fishhook Arete on Russell
 - West Face of Leaning Tower (8 pitches, 5.8 C2)
 - Inti Watana => Resolution Arete (19 pitches, 10c)
