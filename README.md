@@ -7,13 +7,14 @@ In reverse chronological order:
 
 [Google Scholar](https://scholar.google.com/citations?user=ZDjmMuwAAAAJ&hl=en) for a complete list of papers
 
-Guest lectured at: Stanford, Cornell, Princeton, NYU, ML for Protein Engineering seminar, Kipoi Seminar.
+Guest lectured at: Broad institute, Stanford, Cornell, Princeton, NYU, ML for Protein Engineering seminar, Kipoi Seminar.
 
 ---
 
 Secret sauce:
 - [Kakoune](https://kakoune.org/) is a work of art.
 - I get asked about my dotfiles a lot. [Here](https://github.com/ebetica/dotfiles) they are.
+- Developing my own harness [Recurse](https://github.com/ebetica/recurse). Check it out!!
 
 ---
 
